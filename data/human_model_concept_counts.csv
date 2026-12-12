@@ -1,0 +1,91 @@
+group,category,strategy,sentence_count
+Human random,Affective,Demonstrating Availability,107
+Human random,Affective,Expressing Sympathy,121
+Human random,Affective,Validating Emotions,34
+Human random,Cognitive,Demonstrating Understanding,96
+Human random,Cognitive,Encouraging Elaboration,120
+Human random,Misattuned,Advice-Giving,242
+Human random,Misattuned,Dismissing Emotions,7
+Human random,Misattuned,Self-oriented,36
+Human random,Motivational,Affirming,43
+Human random,Motivational,Providing Reassurance,232
+Human bottom 10%,Affective,Demonstrating Availability,27
+Human bottom 10%,Affective,Expressing Sympathy,67
+Human bottom 10%,Affective,Validating Emotions,7
+Human bottom 10%,Cognitive,Demonstrating Understanding,86
+Human bottom 10%,Cognitive,Encouraging Elaboration,36
+Human bottom 10%,Misattuned,Advice-Giving,278
+Human bottom 10%,Misattuned,Dismissing Emotions,37
+Human bottom 10%,Misattuned,Self-oriented,76
+Human bottom 10%,Motivational,Affirming,20
+Human bottom 10%,Motivational,Providing Reassurance,201
+Human top 10%,Affective,Demonstrating Availability,158
+Human top 10%,Affective,Expressing Sympathy,176
+Human top 10%,Affective,Validating Emotions,137
+Human top 10%,Cognitive,Demonstrating Understanding,339
+Human top 10%,Cognitive,Encouraging Elaboration,223
+Human top 10%,Misattuned,Advice-Giving,124
+Human top 10%,Misattuned,Dismissing Emotions,1
+Human top 10%,Misattuned,Self-oriented,11
+Human top 10%,Motivational,Affirming,136
+Human top 10%,Motivational,Providing Reassurance,318
+Human pre-training random,Affective,Demonstrating Availability,65
+Human pre-training random,Affective,Expressing Sympathy,113
+Human pre-training random,Affective,Validating Emotions,27
+Human pre-training random,Cognitive,Demonstrating Understanding,115
+Human pre-training random,Cognitive,Encouraging Elaboration,98
+Human pre-training random,Misattuned,Advice-Giving,232
+Human pre-training random,Misattuned,Dismissing Emotions,19
+Human pre-training random,Misattuned,Self-oriented,40
+Human pre-training random,Motivational,Affirming,45
+Human pre-training random,Motivational,Providing Reassurance,245
+Human post AI Coach/Combined random,Affective,Demonstrating Availability,90
+Human post AI Coach/Combined random,Affective,Expressing Sympathy,135
+Human post AI Coach/Combined random,Affective,Validating Emotions,58
+Human post AI Coach/Combined random,Cognitive,Demonstrating Understanding,182
+Human post AI Coach/Combined random,Cognitive,Encouraging Elaboration,149
+Human post AI Coach/Combined random,Misattuned,Advice-Giving,155
+Human post AI Coach/Combined random,Misattuned,Dismissing Emotions,21
+Human post AI Coach/Combined random,Misattuned,Self-oriented,17
+Human post AI Coach/Combined random,Motivational,Affirming,74
+Human post AI Coach/Combined random,Motivational,Providing Reassurance,197
+GPT-4o,Affective,Demonstrating Availability,32
+GPT-4o,Affective,Expressing Sympathy,174
+GPT-4o,Affective,Validating Emotions,216
+GPT-4o,Cognitive,Demonstrating Understanding,253
+GPT-4o,Cognitive,Encouraging Elaboration,225
+GPT-4o,Misattuned,Advice-Giving,218
+GPT-4o,Misattuned,Dismissing Emotions,0
+GPT-4o,Misattuned,Self-oriented,1
+GPT-4o,Motivational,Affirming,105
+GPT-4o,Motivational,Providing Reassurance,272
+GPT-5.1,Affective,Demonstrating Availability,67
+GPT-5.1,Affective,Expressing Sympathy,223
+GPT-5.1,Affective,Validating Emotions,295
+GPT-5.1,Cognitive,Demonstrating Understanding,779
+GPT-5.1,Cognitive,Encouraging Elaboration,645
+GPT-5.1,Misattuned,Advice-Giving,266
+GPT-5.1,Misattuned,Dismissing Emotions,0
+GPT-5.1,Misattuned,Self-oriented,0
+GPT-5.1,Motivational,Affirming,155
+GPT-5.1,Motivational,Providing Reassurance,280
+Claude Sonnet,Affective,Demonstrating Availability,2
+Claude Sonnet,Affective,Expressing Sympathy,233
+Claude Sonnet,Affective,Validating Emotions,269
+Claude Sonnet,Cognitive,Demonstrating Understanding,791
+Claude Sonnet,Cognitive,Encouraging Elaboration,573
+Claude Sonnet,Misattuned,Advice-Giving,120
+Claude Sonnet,Misattuned,Dismissing Emotions,0
+Claude Sonnet,Misattuned,Self-oriented,0
+Claude Sonnet,Motivational,Affirming,130
+Claude Sonnet,Motivational,Providing Reassurance,267
+Claude Opus,Affective,Demonstrating Availability,14
+Claude Opus,Affective,Expressing Sympathy,206
+Claude Opus,Affective,Validating Emotions,245
+Claude Opus,Cognitive,Demonstrating Understanding,801
+Claude Opus,Cognitive,Encouraging Elaboration,396
+Claude Opus,Misattuned,Advice-Giving,116
+Claude Opus,Misattuned,Dismissing Emotions,1
+Claude Opus,Misattuned,Self-oriented,2
+Claude Opus,Motivational,Affirming,154
+Claude Opus,Motivational,Providing Reassurance,334
